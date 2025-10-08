@@ -7,7 +7,7 @@ import org.openqa.selenium.chrome.ChromeOptions;
 public class LearnLocators {
 
 	public static void main(String[] args) throws InterruptedException {
-		//Used to Handle the chrome Notification in the browser:
+		//Used to Handle the Chrome Notification in the browser:
 		ChromeOptions options = new ChromeOptions();
 		options.addArguments("guest");
 		

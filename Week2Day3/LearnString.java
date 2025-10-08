@@ -34,14 +34,17 @@ public class LearnString {
 		boolean contains = refname.contains("m");
 		System.out.println(contains);
 		
-		//.tochararray(); -- 
-		//.charat(); -- 
-		//.Split(); --
-		//.replace();
-		//.replaceall(); -- 
-		//.tolowercase(); -- 
-		//.touppercase(); -- 
-		//.parseint(); --
+		//.toChararray(); -- to convert the String too Character array
+		String data = "Meenakshi";
+		char[] charArray  = data.toCharArray();
+		
+		for (int i = charArray.length-1; i >=0 ; i--) { //Reverse String
+			System.out.println(charArray[i]);
+		}
+		
+		//.charat(); -- Index value starts from '0'
+		System.out.println("Index value of 3 is " +data.charAt(3));
+	
 		
 	}
 
