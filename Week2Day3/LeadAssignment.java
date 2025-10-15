@@ -22,10 +22,6 @@ public class LeadAssignment {
 		driver.findElement(By.id("companyName")).sendKeys("TestLeaf");
 		driver.findElement(By.id("createLeadForm_firstName")).sendKeys("Meenakshi");
 		driver.findElement(By.id("createLeadForm_lastName")).sendKeys("Meenakshi");
-
-
-		
-		
 	}
 
 }

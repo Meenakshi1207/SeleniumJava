@@ -31,8 +31,10 @@ public class DemonstratingSelectclass {
 		Select opt11 = new Select(dropDown11);
 		opt11.selectByValue("1985");
 		
-		WebElement maleRadio = driver1.findElement(By.xpath("//input[@name='sex' and @value='2']"));
+		WebElement maleRadio = driver1.findElement(By.xpath("(//input[@name='sex'])[2]")
 		maleRadio.click();
+		
+		
 	}
 
 }
